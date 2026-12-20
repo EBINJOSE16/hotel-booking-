@@ -1,0 +1,9 @@
+.cartitems-thumb{
+   width: 50px;
+}
+:hover.remove{
+   color: red;
+}
+.add{
+   width:50px;
+}
